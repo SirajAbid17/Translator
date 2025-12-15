@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Translate App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="text">
+            <div class="text-input">
+                <textarea id="fromtext" placeholder="Enter text to translate..."></textarea>
+                <div class="char-count">
+                    <span id="fromCharCount">0</span> characters
+                </div>
+            </div>
+            <div class="text-output">
+                <textarea id="totext" placeholder="Translation will appear here..." readonly></textarea>
+                <div class="char-count">
+                    <span id="toCharCount">0</span> characters
+                </div>
+            </div>
+            
+            <div class="selectarea">
+                <div class="select1">
+                    <div class="icon-group">
+                        
+                        <i class="far fa-copy copy-icon" title="Copy"></i>
+                        <i class="fas fa-exchange-alt swap-icon" title="Swap languages"></i>
+                    </div>
+                    <div class="select-container">
+                        <select id="from-select" class="lang-select">
+                            <option value="">Select language...</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="select1">
+                    <div class="icon-group">
+                       
+                        <i class="far fa-copy copy-icon" title="Copy"></i>
+                    </div>
+                    <div class="select-container">
+                        <select id="to-select" class="lang-select">
+                            <option value="">Select language...</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button id="transfer">
+            Translate Text
+        </button>
+        
+        
+        <div class="loading" id="loading">
+            Translating...
+        </div>
+    </div>
+    
+    <script src="script.js" type="module"></script>
+</body>
+</html>
